@@ -1,12 +1,42 @@
-# React + Vite
+#  PopX
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React application built as an assignment project.  
+It includes the following pages:
 
-Currently, two official plugins are available:
+- Landing Page  
+- Login Page  
+- Signup Page  
+- Profile Page  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project uses **React Router** for navigation and **Bootstrap 5** for styling.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live demo
+[Run](https://pop-x-tau-five.vercel.app/)
+
+---
+
+##  Installation & Setup
+
+Follow the steps below to run the project locally:
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Jagdish-2023/popX.git
+cd popX
+```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Start the Development Server
+```bash
+npm run dev
+```
+
+---
+
+
